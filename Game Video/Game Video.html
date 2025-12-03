@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Video Player</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0f0f0f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    .main-custom-player-div {
+      width: 90%;
+      max-width: 900px;
+    }
+    video {
+      width: 100%;
+      border-radius: 20px;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-custom-player-div">
+    <div class="rounded-2xl APP1 relative">
+      <div class="rounded-2xl">
+        <div class="barvideo player barvideo-player">
+          <div class="video-preview-player">
+            <div class="videobox-preview videoenv">
+              <div id="vid-cont" class="custom-video-container">
+
+                <video
+                  id="main-video"
+                  class="video-js vjs-default-skin"
+                  playsinline
+                  webkit-playsinline
+                  preload="metadata"
+                  autoplay
+                  controls
+                >
+                  <source src="https://GameClassProd.s3.us-east-005.backblazeb2.com/e540c339-9275-49a8-9afa-4f12ba9d155f/1733770964944zw5P-marvel_s_spider_man__miles_morales_v2.1012.0.0_2024_05_23_13_19_28.mp4" type="video/mp4" />
+                </video>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
